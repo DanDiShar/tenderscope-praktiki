@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TenderScope помогает малому и среднему бизнесу искать подходящие закупки и изучать результаты ИИ-анализа.">
+  <meta name="theme-color" content="#10131c">
+  <title>TenderScope — поиск закупок для бизнеса</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header wrap">
+    <a class="wordmark" href="#top" aria-label="TenderScope, на главную">Tender<span>Scope</span></a>
+    <nav aria-label="Навигация">
+      <a href="#process">Как работает</a>
+      <a href="#screens">Приложение</a>
+      <a href="#project">О проекте</a>
+    </nav>
+    <a class="header-link" href="https://github.com/Maxim-Ustinov/TenderAi" target="_blank" rel="noopener noreferrer">Исходный код</a>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Мобильное приложение для поставщиков</p>
+        <h1 id="hero-title">Находите закупки,<br><em>которые подходят</em><br>вашему бизнесу</h1>
+        <p class="lead">Поисковые профили, карточки тендеров и предварительный анализ документов с помощью ИИ — в одном приложении.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#screens">Посмотреть приложение</a>
+          <a class="button secondary" href="#process">Как работает TenderScope</a>
+        </div>
+        <p class="hero-note">44-ФЗ и 223-ФЗ <span aria-hidden="true">·</span> Источник закупок — ЕИС</p>
+      </div>
+      <div class="hero-art" aria-label="Экран ленты закупок TenderScope">
+        <div class="art-label">ЛЕНТА ЗАКУПОК</div>
+        <div class="phone-frame"><img src="feed.png" alt="Экран приложения со списком закупок"></div>
+        <div class="art-caption"><span>Подборка по профилю</span><strong>Сведения и оценка рядом</strong></div>
+      </div>
+    </section>
+
+    <section class="intro wrap" id="process">
+      <div class="section-heading"><p class="eyebrow">Путь пользователя</p><h2>От поиска к решению<br>об участии</h2></div>
+      <div class="steps">
+        <article><span>01</span><h3>Настройте профиль</h3><p>Задайте ключевые слова, регион и другие параметры поиска. Профили позволяют хранить отдельные подборки.</p></article>
+        <article><span>02</span><h3>Изучите закупку</h3><p>Откройте карточку, чтобы увидеть цену, сроки и доступный результат анализа документов.</p></article>
+        <article><span>03</span><h3>Сохраните важное</h3><p>Добавьте закупку в избранное и перейдите к исходному извещению для самостоятельной проверки.</p></article>
+      </div>
+    </section>
+
+    <section class="detail" id="screens">
+      <div class="wrap detail-grid">
+        <div class="detail-art"><img src="analysis.png" alt="Экран приложения с компонентами ИИ-оценки закупки"></div>
+        <div class="detail-copy">
+          <p class="eyebrow">Анализ документов</p>
+          <h2>Оценка, которую можно изучить</h2>
+          <p>Приложение показывает доступные показатели закупки, отдельные составляющие оценки и описание рисков.</p>
+          <ul><li>Сведения о закупке и заказчике</li><li>Выгодность и конкуренция</li><li>Результаты анализа и риски</li></ul>
+          <p class="fineprint">ИИ помогает с предварительным разбором. Условия и сроки необходимо проверять в документах закупки.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about wrap" id="project">
+      <div><p class="eyebrow">О проекте</p><h2>Создаём инструмент<br>для малого бизнеса</h2></div>
+      <div><p>TenderScope — разрабатываемый командой мобильный продукт для поиска и предварительного анализа закупок. Система получает сведения из ЕИС и показывает их с учётом поискового профиля.</p><p>Клиентская часть создана на Flutter, серверная — на ASP.NET Core. Исходный код доступен в репозитории проекта.</p><a class="text-link" href="https://github.com/Maxim-Ustinov/TenderAi" target="_blank" rel="noopener noreferrer">Перейти к репозиторию</a></div>
+    </section>
+    <section class="closing wrap"><div><p class="eyebrow">TenderScope</p><h2>Изучайте закупки с контекстом</h2><p>Посмотрите интерфейс и основные возможности проекта.</p></div><a class="button primary" href="#screens">Открыть демонстрацию</a></section>
+  </main>
+  <footer class="wrap footer"><a class="wordmark" href="#top">Tender<span>Scope</span></a><p>Учебный проект команды TenderScope</p><a href="https://zakupki.gov.ru/" target="_blank" rel="noopener noreferrer">Официальный сайт ЕИС</a></footer>
+</body>
+</html>
