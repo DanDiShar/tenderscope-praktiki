@@ -1,6 +1,8 @@
 # 07 Питч TenderScope
 
-[Открыть PDF](07_Питч_TenderScope.pdf) · [Скачать PowerPoint](07_Питч_TenderScope.pptx) · [Текст выступления](Текст_питча.md)
+[Открыть PDF](07_Питч_TenderScope.pdf) · [Скачать PowerPoint](07_Питч_TenderScope.pptx)
+
+[Текст выступления](Текст_питча.md)
 
 Постраничный просмотр:
 
